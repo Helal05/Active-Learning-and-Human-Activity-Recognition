@@ -1,0 +1,10 @@
+^C:\USERS\DELL\DESKTOP\DASHBOARD FOR ACTIVE LEARNING AND HUMAN ACTIVITY RECOGNITION\ACTIVE_LEARNING_DASHBOARD\BUILD\WINDOWS\X64\CMAKEFILES\9BEE76ADFEBA0C91DC6044D6D04C411C\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows" "-BC:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/active_learning_dashboard.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\CMakeFiles\09eb0b6df220c7747e64cd832e17e62d\flutter_windows.dll.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\CMakeFiles\397dbb8a0b7bd1df506c820ac6f5474d\flutter_assemble.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\CMakeFiles\flutter_assemble" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{774B1C66-9EC5-3DD6-A41D-6E3BE2944380}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

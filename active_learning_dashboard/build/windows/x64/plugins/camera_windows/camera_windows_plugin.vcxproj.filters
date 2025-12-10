@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\camera_windows.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\camera_plugin.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\camera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\capture_controller.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\capture_engine_listener.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\string_utils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\capture_device_info.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\messages.g.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\preview_handler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\record_handler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\photo_handler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\texture_handler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\include\camera_windows\camera_windows.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\camera_plugin.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\capture_controller.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\capture_controller_listener.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\capture_engine_listener.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\string_utils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\capture_device_info.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\messages.g.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\preview_handler.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\record_handler.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\photo_handler.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\texture_handler.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\com_heap_ptr.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows\flutter\ephemeral\.plugin_symlinks\camera_windows\windows\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{7819A22A-6935-3D92-98E2-1871F2D65E35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E9E69FDE-FCC7-34E3-BBDD-90CE1D4C2CB0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/CMakeFiles/INSTALL.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/CMakeFiles/ALL_BUILD.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/CMakeFiles/ZERO_CHECK.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/flutter/CMakeFiles/flutter_wrapper_plugin.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/flutter/CMakeFiles/flutter_wrapper_app.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/flutter/CMakeFiles/flutter_assemble.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/flutter/CMakeFiles/INSTALL.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/runner/CMakeFiles/active_learning_dashboard.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/runner/CMakeFiles/INSTALL.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/runner/CMakeFiles/ALL_BUILD.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/plugins/camera_windows/CMakeFiles/camera_windows_plugin.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/plugins/camera_windows/CMakeFiles/INSTALL.dir
+C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64/plugins/camera_windows/CMakeFiles/ALL_BUILD.dir

@@ -1,0 +1,32 @@
+Analyzing active_learning_dashboard...                          
+
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:12:7 - deprecated_member_use
+   info - 'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:17:7 - deprecated_member_use
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\core\theme\app_theme.dart:24:16 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:29:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\active_learning\screens\active_learning_screen.dart:35:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\active_learning\screens\active_learning_screen.dart:69:55 - deprecated_member_use
+  error - Target of URI doesn't exist: '../../shared/widgets/app_sidebar.dart' - lib\features\dashboard\screens\dashboard_layout.dart:2:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../shared/widgets/app_header.dart' - lib\features\dashboard\screens\dashboard_layout.dart:3:8 - uri_does_not_exist
+  error - The name 'AppHeader' isn't a class - lib\features\dashboard\screens\dashboard_layout.dart:30:21 - creation_with_non_type
+  error - The method 'AppSidebar' isn't defined for the type '_DashboardLayoutState' - lib\features\dashboard\screens\dashboard_layout.dart:33:11 - undefined_method
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\screens\monitoring_screen.dart:57:77 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\screens\monitoring_screen.dart:67:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\screens\monitoring_screen.dart:83:35 - deprecated_member_use
+  error - Invalid constant value - lib\features\dashboard\screens\overview_screen.dart:56:23 - invalid_constant
+  error - The getter 'cctv' isn't defined for the type 'LucideIcons' - lib\features\dashboard\screens\overview_screen.dart:56:35 - undefined_getter
+  error - The named parameter 'tooltipBgColor' isn't defined - lib\features\dashboard\widgets\activity_chart.dart:30:23 - undefined_named_parameter
+  error - The named parameter 'meta' is required, but there's no corresponding argument - lib\features\dashboard\widgets\activity_chart.dart:61:34 - missing_required_argument
+  error - The named parameter 'axisSide' isn't defined - lib\features\dashboard\widgets\activity_chart.dart:62:29 - undefined_named_parameter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\widgets\activity_chart.dart:94:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\widgets\activity_chart.dart:127:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\widgets\stat_card.dart:38:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\widgets\stat_card.dart:47:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\history\screens\history_screen.dart:27:66 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\history\screens\history_screen.dart:27:97 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets\app_header.dart:54:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets\app_header.dart:56:41 - deprecated_member_use
+  error - Arguments of a constant creation must be constant expressions - lib\shared\widgets\app_sidebar.dart:26:22 - const_with_non_constant_argument
+  error - The getter 'cctv' isn't defined for the type 'LucideIcons' - lib\shared\widgets\app_sidebar.dart:26:34 - undefined_getter
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
