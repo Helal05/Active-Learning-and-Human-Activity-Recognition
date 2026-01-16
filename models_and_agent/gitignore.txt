@@ -1,0 +1,51 @@
+# .gitignore for Safety Monitoring System
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+venv_isolated/
+env/
+ENV/
+
+# YOLO models (large files - don't push)
+*.pt
+!yolov*.pt  # Allow YOLO model files if needed (comment this out if too large)
+
+# Dataset images (large folders - don't push all)
+5_tr20/*.jpg
+5_tr20/*.png
+archive/
+datasets/
+
+# Test outputs
+test_outputs/
+*.log
+
+# Temporary files
+*.tmp
+nul
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Specific to this project
+# Keep only 2-3 sample images for demo
+!5_tr20/sample_*.jpg

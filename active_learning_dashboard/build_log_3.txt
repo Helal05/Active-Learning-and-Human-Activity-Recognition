@@ -1,0 +1,1052 @@
+[ +337 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[   +1 ms] executing: [C:\src\flutter/] git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[ +101 ms] Exit code 0 from: git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[        ] 2025-11-18 09:27:21 -0500
+[  +43 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +3 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +104 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +5 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +60 ms] Skipping pub get: version match.
+[ +119 ms] Found plugin path_provider at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +6 ms] Found plugin path_provider_windows at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[  +10 ms] Found plugin path_provider_linux at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +6 ms] Found plugin path_provider_foundation at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.5.1\
+[   +5 ms] Found plugin path_provider_android at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[  +22 ms] Found plugin camera_windows at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_windows-0.2.6+4\
+[   +7 ms] Found plugin camera at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera-0.11.3\
+[   +2 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.33\
+[   +1 ms] Found plugin camera_web at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_web-0.3.5+2\
+[   +8 ms] Found plugin camera_avfoundation at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_avfoundation-0.9.22+6\
+[   +2 ms] Found plugin camera_android_camerax at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_android_camerax-0.6.26+2\
+[  +68 ms] Found plugin path_provider at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +4 ms] Found plugin path_provider_linux at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +2 ms] Found plugin path_provider_foundation at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.5.1\
+[   +1 ms] Found plugin path_provider_android at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[  +14 ms] Found plugin camera_windows at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_windows-0.2.6+4\
+[   +5 ms] Found plugin camera at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera-0.11.3\
+[   +1 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.33\
+[   +1 ms] Found plugin camera_web at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_web-0.3.5+2\
+[   +2 ms] Found plugin camera_avfoundation at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_avfoundation-0.9.22+6\
+[   +1 ms] Found plugin camera_android_camerax at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_android_camerax-0.6.26+2\
+[  +12 ms] Skipping generating web_plugin_registrant.dart because it is up-to-date.
+[  +35 ms] Found plugin path_provider at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +4 ms] Found plugin path_provider_linux at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin path_provider_foundation at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.5.1\
+[   +1 ms] Found plugin path_provider_android at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[  +13 ms] Found plugin camera_windows at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_windows-0.2.6+4\
+[   +6 ms] Found plugin camera at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera-0.11.3\
+[   +1 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.33\
+[   +2 ms] Found plugin camera_web at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_web-0.3.5+2\
+[   +2 ms] Found plugin camera_avfoundation at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_avfoundation-0.9.22+6\
+[   +1 ms] Found plugin camera_android_camerax at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_android_camerax-0.6.26+2\
+[   +7 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[ +135 ms] Initializing file store
+[   +1 ms] Done initializing file store
+[  +12 ms] Skipping target: gen_localizations
+[   +3 ms] gen_dart_plugin_registrant: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\.dart_tool\package_config.json,C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\.dart_tool\flutter_build\dart_plugin_registrant.dart}
+[  +52 ms] Found plugin path_provider at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +8 ms] Found plugin path_provider_linux at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +2 ms] Found plugin path_provider_foundation at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.5.1\
+[        ] Found plugin path_provider_android at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[  +10 ms] Found plugin camera_windows at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_windows-0.2.6+4\
+[   +3 ms] Found plugin camera at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera-0.11.3\
+[   +1 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.33\
+[   +1 ms] Found plugin camera_web at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_web-0.3.5+2\
+[   +2 ms] Found plugin camera_avfoundation at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_avfoundation-0.9.22+6\
+[   +1 ms] Found plugin camera_android_camerax at C:\Users\dell\AppData\Local\Pub\Cache\hosted\pub.dev\camera_android_camerax-0.6.26+2\
+[   +8 ms] Skipping generating dart_plugin_registrant.dart because it is up-to-date.
+[        ] gen_dart_plugin_registrant: Complete
+[   +2 ms] Skipping target: _composite
+[   +2 ms] complete
+[   +5 ms] Launching lib\main.dart on Windows in debug mode...
+[   +4 ms] C:\src\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe C:\src\flutter\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root C:\src\flutter\bin\cache\artifacts\engine\common\flutter_patched_sdk/ --incremental --target=flutter --experimental-emit-debug-metadata -DFLUTTER_VERSION=3.38.2 -DFLUTTER_CHANNEL=stable -DFLUTTER_GIT_URL=https://github.com/flutter/flutter.git -DFLUTTER_FRAMEWORK_REVISION=f5a8537f90 -DFLUTTER_ENGINE_REVISION=b5990e5ccc -DFLUTTER_DART_VERSION=3.10.0 --output-dill C:\Users\dell\AppData\Local\Temp\flutter_tools.9afd75d4\flutter_tool.8d1010d\app.dill --packages C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\.dart_tool\package_config.json -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --filesystem-scheme org-dartlang-root --initialize-from-dill build\2620954bb9b03a3ad628b6c1704e3af2.cache.dill.track.dill --source file:///C:/Users/dell/Desktop/Dashboard%20for%20Active%20Learning%20and%20Human%20Activity%20Recognition/active_learning_dashboard/.dart_tool/flutter_build/dart_plugin_registrant.dart --source package:flutter/src/dart_plugin_registrant.dart -Dflutter.dart_plugin_registrant=file:///C:/Users/dell/Desktop/Dashboard%20for%20Active%20Learning%20and%20Human%20Activity%20Recognition/active_learning_dashboard/.dart_tool/flutter_build/dart_plugin_registrant.dart --verbosity=error --enable-experiment=alternative-invalidation-strategy
+[  +29 ms] executing: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.NativeDesktop Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[  +75 ms] Exit code 0 from: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.NativeDesktop Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[        ] []
+[        ] executing: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.VCTools Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[  +76 ms] Exit code 0 from: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.VCTools Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[        ] [
+             {
+               "instanceId": "08b79a79",
+               "installDate": "2025-10-31T16:31:43Z",
+               "installationName": "VisualStudio/17.14.19+36623.8",
+               "installationPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools",
+               "installationVersion": "17.14.36623.8",
+               "productId": "Microsoft.VisualStudio.Product.BuildTools",
+               "productPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\Tools\\LaunchDevCmd.bat",
+               "state": 4294967295,
+               "isComplete": true,
+               "isLaunchable": true,
+               "isPrerelease": false,
+               "isRebootRequired": false,
+               "displayName": "Visual Studio Build Tools 2022",
+               "description": "The Visual Studio Build Tools allows you to build native and managed MSBuild-based applications without requiring the Visual Studio IDE. There are options to install the Visual C++ compilers and libraries, MFC, ATL, and C++/CLI support.",
+               "channelId": "VisualStudio.17.Release",
+               "channelUri": "https://aka.ms/vs/17/release/channel",
+               "enginePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\resources\\app\\ServiceHub\\Services\\Microsoft.VisualStudio.Setup.Service",
+               "installedChannelId": "VisualStudio.17.Release",
+               "installedChannelUri": "https://aka.ms/vs/17/release/channel",
+               "releaseNotes": "https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-v17.14#17.14.19",
+               "resolvedInstallationPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools",
+               "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=661288",
+               "updateDate": "2025-10-31T16:31:43.6797501Z",
+               "catalog": {
+                 "buildBranch": "d17.14",
+                 "buildVersion": "17.14.36623.8",
+                 "id": "VisualStudio/17.14.19+36623.8",
+                 "localBuild": "build-lab",
+                 "manifestName": "VisualStudio",
+                 "manifestType": "installer",
+                 "productDisplayVersion": "17.14.19",
+                 "productLine": "Dev17",
+                 "productLineVersion": "2022",
+                 "productMilestone": "RTW",
+                 "productMilestoneIsPreRelease": "False",
+                 "productName": "Visual Studio",
+                 "productPatchVersion": "19",
+                 "productPreReleaseMilestoneSuffix": "1.0",
+                 "productSemanticVersion": "17.14.19+36623.8",
+                 "requiredEngineVersion": "3.14.2086.54749"
+               },
+               "properties": {
+                 "campaignId": "",
+                 "channelManifestId": "VisualStudio.17.Release/17.14.19+36623.8",
+                 "includeRecommended": "0",
+                 "nickname": "2",
+                 "setupEngineFilePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\setup.exe"
+               }
+             }
+           ]
+[   +4 ms] Building Windows application...
+[  +58 ms] <- compile package:active_learning_dashboard/main.dart
+[   +2 ms] executing: C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -S C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\windows -B C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64 -G Visual Studio 17 2022 -A x64 -DFLUTTER_TARGET_PLATFORM=windows-x64
+[ +113 ms] -- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.22621.
+[  +33 ms] -- Configuring done (0.0s)
+[ +965 ms] -- Generating done (0.9s)
+[  +38 ms] -- Build files have been written to: C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64
+[  +22 ms] executing: C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe --build C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64 --config Debug --target INSTALL --verbose
+[  +88 ms] Change Dir: 'C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/build/windows/x64'
+[        ] Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" INSTALL.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+[ +152 ms] MSBuild version 17.14.23+b0019275e for .NET Framework
+[  +86 ms] Build started 12/10/2025 2:46:04 PM.
+[ +279 ms] lib/features/auth/screens/login_screen.dart:68:9: Error: Expected a class member, but got ')'.
+[        ]         );
+[        ]         ^
+[        ] lib/features/auth/screens/login_screen.dart:68:10: Error: Expected a class member, but got ';'.
+[        ]         );
+[        ]          ^
+[        ] lib/features/auth/screens/login_screen.dart:70:9: Error: Expected a class member, but got 'if'.
+[        ]         if (mounted) {
+[        ]         ^^
+[        ] lib/features/auth/screens/login_screen.dart:70:12: Error: Expected an identifier, but got '('.
+[        ] Try inserting an identifier before '('.
+[        ]         if (mounted) {
+[        ]            ^
+[        ] lib/features/auth/screens/login_screen.dart:82:9: Error: 'catch' can't be used as an identifier because it's a keyword.
+[        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]       } catch (e) {
+[        ]         ^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:84:9: Error: 'finally' can't be used as an identifier because it's a keyword.
+[        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]       } finally {
+[        ]         ^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:84:9: Error: A function declaration needs an explicit list of parameters.
+[        ] Try adding a parameter list to the function declaration.
+[        ]       } finally {
+[        ]         ^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:87:5: Error: Expected a declaration, but got '}'.
+[        ]     });
+[        ]     ^
+[        ] lib/features/auth/screens/login_screen.dart:87:6: Error: Expected a declaration, but got ')'.
+[        ]     });
+[        ]      ^
+[        ] lib/features/auth/screens/login_screen.dart:87:7: Error: Unexpected token ';'.
+[        ]     });
+[        ]       ^
+[        ] lib/features/auth/screens/login_screen.dart:88:3: Error: Expected a declaration, but got '}'.
+[        ]   }
+[        ]   ^
+[        ] lib/features/auth/screens/login_screen.dart:262:1: Error: Expected a declaration, but got '}'.
+[        ] }
+[        ] ^
+[        ] lib/features/auth/screens/register_screen.dart:56:9: Error: Expected a class member, but got 'if'.
+[        ]         if (mounted) {
+[        ]         ^^
+[        ] lib/features/auth/screens/register_screen.dart:56:12: Error: Expected an identifier, but got '('.
+[        ] Try inserting an identifier before '('.
+[        ]         if (mounted) {
+[        ]            ^
+[        ] lib/features/auth/screens/register_screen.dart:73:9: Error: 'catch' can't be used as an identifier because it's a keyword.
+[        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]       } catch (e) {
+[        ]         ^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:75:9: Error: 'finally' can't be used as an identifier because it's a keyword.
+[        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]       } finally {
+[        ]         ^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:75:9: Error: A function declaration needs an explicit list of parameters.
+[        ] Try adding a parameter list to the function declaration.
+[        ]       } finally {
+[        ]         ^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:78:5: Error: Expected a declaration, but got '}'.
+[        ]     });
+[        ]     ^
+[        ] lib/features/auth/screens/register_screen.dart:78:6: Error: Expected a declaration, but got ')'.
+[        ]     });
+[        ]      ^
+[        ] lib/features/auth/screens/register_screen.dart:78:7: Error: Unexpected token ';'.
+[        ]     });
+[        ]       ^
+[        ] lib/features/auth/screens/register_screen.dart:79:3: Error: Expected a declaration, but got '}'.
+[        ]   }
+[        ]   ^
+[        ] lib/features/auth/screens/register_screen.dart:200:1: Error: Expected a declaration, but got '}'.
+[        ] }
+[        ] ^
+[        ] lib/shared/widgets/logout_dialog.dart:50:9: Error: Expected a class member, but got 'if'.
+[        ]         if (mounted) {
+[        ]         ^^
+[        ] lib/shared/widgets/logout_dialog.dart:50:12: Error: Expected an identifier, but got '('.
+[        ] Try inserting an identifier before '('.
+[        ]         if (mounted) {
+[        ]            ^
+[        ] lib/shared/widgets/logout_dialog.dart:65:9: Error: 'catch' can't be used as an identifier because it's a keyword.
+[        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]       } catch (e) {
+[        ]         ^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:67:9: Error: 'finally' can't be used as an identifier because it's a keyword.
+[        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]       } finally {
+[        ]         ^^^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:67:9: Error: A function declaration needs an explicit list of parameters.
+[        ] Try adding a parameter list to the function declaration.
+[        ]       } finally {
+[        ]         ^^^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:70:5: Error: Expected a declaration, but got '}'.
+[        ]     });
+[        ]     ^
+[        ] lib/shared/widgets/logout_dialog.dart:70:6: Error: Expected a declaration, but got ')'.
+[        ]     });
+[        ]      ^
+[        ] lib/shared/widgets/logout_dialog.dart:70:7: Error: Unexpected token ';'.
+[        ]     });
+[        ]       ^
+[        ] lib/shared/widgets/logout_dialog.dart:71:3: Error: Expected a declaration, but got '}'.
+[        ]   }
+[        ]   ^
+[        ] lib/shared/widgets/logout_dialog.dart:105:1: Error: Expected a declaration, but got '}'.
+[        ] }
+[        ] ^
+[  +68 ms] lib/features/auth/screens/login_screen.dart:17:7: Error: The non-abstract class '_LoginScreenState' is missing implementations for these members:
+[        ]  - State.build
+[        ] Try to either
+[        ]  - provide an implementation,
+[        ]  - inherit an implementation from a superclass or mixin,
+[        ]  - mark the class as abstract, or
+[        ]  - provide a 'noSuchMethod' implementation.
+[        ] class _LoginScreenState extends State<LoginScreen> {
+[        ]       ^^^^^^^^^^^^^^^^^
+[        ] /C:/src/flutter/packages/flutter/lib/src/widgets/framework.dart:1461:10: Context: 'State.build' is defined here.
+[        ]   Widget build(BuildContext context);
+[        ]          ^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:15:7: Error: The non-abstract class '_RegisterScreenState' is missing implementations for these members:
+[        ]  - State.build
+[        ] Try to either
+[        ]  - provide an implementation,
+[        ]  - inherit an implementation from a superclass or mixin,
+[        ]  - mark the class as abstract, or
+[        ]  - provide a 'noSuchMethod' implementation.
+[        ] class _RegisterScreenState extends State<RegisterScreen> {
+[        ]       ^^^^^^^^^^^^^^^^^^^^
+[        ] /C:/src/flutter/packages/flutter/lib/src/widgets/framework.dart:1461:10: Context: 'State.build' is defined here.
+[        ]   Widget build(BuildContext context);
+[        ]          ^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:16:7: Error: The non-abstract class '_LogoutDialogState' is missing implementations for these members:
+[        ]  - State.build
+[        ] Try to either
+[        ]  - provide an implementation,
+[        ]  - inherit an implementation from a superclass or mixin,
+[        ]  - mark the class as abstract, or
+[        ]  - provide a 'noSuchMethod' implementation.
+[        ] class _LogoutDialogState extends State<LogoutDialog> {
+[        ]       ^^^^^^^^^^^^^^^^^^
+[        ] /C:/src/flutter/packages/flutter/lib/src/widgets/framework.dart:1461:10: Context: 'State.build' is defined here.
+[        ]   Widget build(BuildContext context);
+[        ]          ^^^^^
+[        ] Project "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\INSTALL.vcxproj" on node 1 (default targets).
+[        ] Project "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\INSTALL.vcxproj" (1) is building "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\ZERO_CHECK.vcxproj" (2) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[   +5 ms] InitializeBuildStatus:
+[        ]   Creating "x64\Debug\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "x64\Debug\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild".
+[  +18 ms] CustomBuild:
+[        ]   All outputs are up-to-date.
+[  +44 ms] lib/features/auth/screens/login_screen.dart:36:9: Error: The method '_startAutoVerify' isn't defined for the type '_LoginScreenState'.
+[        ]  - '_LoginScreenState' is from 'package:active_learning_dashboard/features/auth/screens/login_screen.dart' ('lib/features/auth/screens/login_screen.dart').
+[        ] Try correcting the name to the name of an existing method, or defining a method named '_startAutoVerify'.
+[        ]         _startAutoVerify();
+[        ]         ^^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:85:13: Error: Undefined name 'mounted'.
+[        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]             ^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:85:37: Error: Setter not found: '_isVerifying'.
+[        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]                                     ^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:85:22: Error: Method not found: 'setState'.
+[        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]                      ^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:91:9: Error: Undefined name '_formKey'.
+[        ]     if (_formKey.currentState!.validate()) {
+[        ]         ^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:92:22: Error: Setter not found: '_isVerifying'.
+[        ]       setState(() => _isVerifying = true);
+[        ]                      ^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:92:7: Error: Method not found: 'setState'.
+[        ]       setState(() => _isVerifying = true);
+[        ]       ^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:94:46: Error: Undefined name '_usernameController'.
+[        ]       final result = await authService.login(_usernameController.text, password: _passwordController.text);
+[        ]                                              ^^^^^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:94:82: Error: Undefined name '_passwordController'.
+[        ]       final result = await authService.login(_usernameController.text, password: _passwordController.text);
+[        ]                                                                                  ^^^^^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:95:22: Error: Setter not found: '_isVerifying'.
+[        ]       setState(() => _isVerifying = false);
+[        ]                      ^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:95:7: Error: Method not found: 'setState'.
+[        ]       setState(() => _isVerifying = false);
+[        ]       ^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:97:11: Error: Undefined name 'mounted'.
+[        ]       if (mounted) {
+[        ]           ^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:100:13: Error: Undefined name 'context'.
+[        ]             context,
+[        ]             ^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:104:32: Error: Undefined name 'context'.
+[        ]           ScaffoldMessenger.of(context).showSnackBar(
+[        ]                                ^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:159:26: Error: Undefined name '_formKey'.
+[        ]                     key: _formKey,
+[        ]                          ^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:172:39: Error: Undefined name '_usernameController'.
+[        ]                           controller: _usernameController,
+[        ]                                       ^^^^^^^^^^^^^^^^^^^
+[        ] FinalizeBuildStatus:
+[        ] lib/features/auth/screens/login_screen.dart:181:30: Error: Undefined name '_isFaceLoginActive'.
+[        ]                         if (!_isFaceLoginActive) ...[
+[        ]                              ^^^^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:183:41: Error: Undefined name '_passwordController'.
+[        ]                             controller: _passwordController,
+[        ]                                         ^^^^^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:194:40: Error: Undefined name '_isVerifying'.
+[        ]                             onPressed: _isVerifying ? null : _handleLogin,
+[        ]                                        ^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:196:36: Error: Undefined name '_isVerifying'.
+[        ]                             child: _isVerifying
+[        ]                                    ^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:228:38: Error: Undefined name '_toggleFaceLogin'.
+[        ]                           onPressed: _toggleFaceLogin,
+[        ]                                      ^^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/login_screen.dart:230:38: Error: Undefined name '_isFaceLoginActive'.
+[        ]                           icon: Icon(_isFaceLoginActive ? Icons.close : Icons.face),
+[        ]                                      ^^^^^^^^^^^^^^^^^^
+[        ]   Deleting file "x64\Debug\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild".
+[        ]   Touching "x64\Debug\ZERO_CHECK\ZERO_CHECK.tlog\ZERO_CHECK.lastbuildstate".
+[        ] Done Building Project "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\ZERO_CHECK.vcxproj" (default targets).
+[        ] lib/features/auth/screens/login_screen.dart:231:39: Error: Undefined name '_isFaceLoginActive'.
+[        ]                           label: Text(_isFaceLoginActive ? 'Cancel Face Login' : 'Login with Face ID'),
+[        ]                                       ^^^^^^^^^^^^^^^^^^
+[   +2 ms] lib/features/auth/screens/register_screen.dart:37:9: Error: The method '_startAutoCapture' isn't defined for the type '_RegisterScreenState'.
+[        ]  - '_RegisterScreenState' is from 'package:active_learning_dashboard/features/auth/screens/register_screen.dart' ('lib/features/auth/screens/register_screen.dart').
+[        ] Try correcting the name to the name of an existing method, or defining a method named '_startAutoCapture'.
+[        ]         _startAutoCapture();
+[        ]         ^^^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:76:13: Error: Undefined name 'mounted'.
+[        ]         if (mounted) setState(() => _isRegistering = false);
+[        ]             ^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:76:37: Error: Setter not found: '_isRegistering'.
+[        ]         if (mounted) setState(() => _isRegistering = false);
+[        ]                                     ^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:76:22: Error: Method not found: 'setState'.
+[        ]         if (mounted) setState(() => _isRegistering = false);
+[        ]                      ^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:82:9: Error: Undefined name '_formKey'.
+[        ]     if (_formKey.currentState!.validate()) {
+[        ]         ^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:83:22: Error: Setter not found: '_showCamera'.
+[        ]       setState(() => _showCamera = true);
+[        ]                      ^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:83:7: Error: Method not found: 'setState'.
+[        ]       setState(() => _showCamera = true);
+[        ]       ^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:84:7: Error: Method not found: '_initializeCamera'.
+[        ]       _initializeCamera();
+[        ]       ^^^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:110:26: Error: Undefined name '_showCamera'.
+[        ]                   child: _showCamera 
+[        ]                          ^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:125:31: Error: Undefined name '_isRegistering'.
+[        ]                           if (_isRegistering)
+[        ]                               ^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:130:31: Error: Undefined name '_cameraService'.
+[        ]                               _cameraService.stopStream();
+[        ]                               ^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:131:46: Error: Setter not found: '_showCamera'.
+[        ]                               setState(() => _showCamera = false);
+[        ]                                              ^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:131:31: Error: Method not found: 'setState'.
+[        ]                               setState(() => _showCamera = false);
+[        ]                               ^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:138:30: Error: Undefined name '_formKey'.
+[        ]                         key: _formKey,
+[        ]                              ^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:151:43: Error: Undefined name '_nameController'.
+[        ]                               controller: _nameController,
+[        ]                                           ^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:161:43: Error: Undefined name '_passwordController'.
+[        ]                               controller: _passwordController,
+[        ]                                           ^^^^^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:186:15: Error: Undefined name '_showCamera'.
+[        ]           if (_showCamera)
+[        ]               ^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:191:24: Error: Undefined name '_isCameraInitialized'.
+[        ]                 child: _isCameraInitialized
+[        ]                        ^^^^^^^^^^^^^^^^^^^^
+[        ] lib/features/auth/screens/register_screen.dart:192:37: Error: Undefined name '_cameraService'.
+[        ]                     ? CameraPreview(_cameraService.controller!)
+[        ]                                     ^^^^^^^^^^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:33:9: Error: The method '_startAutoVerify' isn't defined for the type '_LogoutDialogState'.
+[        ]  - '_LogoutDialogState' is from 'package:active_learning_dashboard/shared/widgets/logout_dialog.dart' ('lib/shared/widgets/logout_dialog.dart').
+[        ] Try correcting the name to the name of an existing method, or defining a method named '_startAutoVerify'.
+[        ]         _startAutoVerify();
+[        ]         ^^^^^^^^^^^^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:68:13: Error: Undefined name 'mounted'.
+[        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]             ^^^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:68:37: Error: Setter not found: '_isVerifying'.
+[        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]                                     ^^^^^^^^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:68:22: Error: Method not found: 'setState'.
+[        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]                      ^^^^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:84:20: Error: Undefined name '_isCameraInitialized'.
+[        ]             child: _isCameraInitialized
+[        ]                    ^^^^^^^^^^^^^^^^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:85:33: Error: Undefined name '_cameraService'.
+[        ]                 ? CameraPreview(_cameraService.controller!)
+[        ]                                 ^^^^^^^^^^^^^^
+[        ] lib/shared/widgets/logout_dialog.dart:90:15: Error: Undefined name '_isVerifying'.
+[        ]           if (_isVerifying)
+[        ]               ^^^^^^^^^^^^
+[ +141 ms] Project "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\INSTALL.vcxproj" (1) is building "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\ALL_BUILD.vcxproj" (3) on node 1 (default targets).
+[        ] Project "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\ALL_BUILD.vcxproj" (3) is building "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\runner\active_learning_dashboard.vcxproj" (4) on node 1 (default targets).
+[        ] Project "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\runner\active_learning_dashboard.vcxproj" (4) is building "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj" (5) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[   +1 ms] InitializeBuildStatus:
+[        ]   Touching "x64\Debug\flutter_assemble\flutter_assemble.tlog\unsuccessfulbuild".
+[   +6 ms] CustomBuild:
+[        ]   "The build of 'C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\CMakeFiles\397dbb8a0b7bd1df506c820ac6f5474d\flutter_assemble.rule' depends on 'C:\USERS\DELL\DESKTOP\DASHBOARD FOR ACTIVE LEARNING AND HUMAN ACTIVITY RECOGNITION\ACTIVE_LEARNING_DASHBOARD\WINDOWS\FLUTTER\EPHEMERAL\FLUTTER_WINDOWS.DLL' which is produced by the build of 'C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\CMakeFiles\09eb0b6df220c7747e64cd832e17e62d\flutter_windows.dll.rule'. The items cannot be built in parallel."
+[  +89 ms]   Generating C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/flutter_windows.dll, C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/flutter_export.h, C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/flutter_windows.h, C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/flutter_messenger.h, C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/flutter_plugin_registrar.h, C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/flutter_texture_registrar.h, C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/cpp_client_wrapper/core_implementations.cc, C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/cpp_client_wrapper/standard_codec.cc, C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/cpp_client_wrapper/plugin_registrar.cc, C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/cpp_client_wrapper/flutter_engine.cc, C:/Users/dell/Desktop/Dashboard for Active Learning and Human Activity Recognition/active_learning_dashboard/windows/flutter/ephemeral/cpp_client_wrapper/flutter_view_controller.cc, _phony_
+[+2272 ms]   [ +234 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [   +1 ms] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[   +8 ms]   [  +17 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +2 ms]   [   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +69 ms]   [  +69 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[   +1 ms]   [   +2 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +38 ms]   [  +38 ms] Initializing file store
+[  +27 ms]   [  +27 ms] Done initializing file store
+[ +121 ms]   [ +121 ms] Skipping target: dart_build
+[   +2 ms]   [   +3 ms] Skipping target: gen_dart_plugin_registrant
+[+4281 ms]   [+4279 ms] Skipping target: unpack_windows
+[        ]   [   +1 ms] Skipping target: install_code_assets
+[        ]   [        ] Skipping target: gen_localizations
+[ +878 ms]   [ +879 ms] kernel_snapshot_program: Starting due to {InvalidatedReasonKind.outputSetAddition: The following outputs were added to the output set: C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\.dart_tool\flutter_build\82ce22ddb12026eb1166170631ed6eeb\app.dill}
+[  +14 ms]   [  +13 ms] C:\src\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe C:\src\flutter\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root C:\src\flutter\bin\cache\artifacts\engine\common\flutter_patched_sdk/ --target=flutter --no-print-incremental-dependencies -DFLUTTER_VERSION=3.38.2 -DFLUTTER_CHANNEL=stable -DFLUTTER_GIT_URL=https://github.com/flutter/flutter.git -DFLUTTER_FRAMEWORK_REVISION=f5a8537f90 -DFLUTTER_ENGINE_REVISION=b5990e5ccc -DFLUTTER_DART_VERSION=3.10.0 -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --packages C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\.dart_tool\package_config.json --output-dill C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\.dart_tool\flutter_build\82ce22ddb12026eb1166170631ed6eeb\app.dill --depfile C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\.dart_tool\flutter_build\82ce22ddb12026eb1166170631ed6eeb\kernel_snapshot_program.d --incremental --initialize-from-dill C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\.dart_tool\flutter_build\82ce22ddb12026eb1166170631ed6eeb\app.dill --source file:///C:/Users/dell/Desktop/Dashboard%20for%20Active%20Learning%20and%20Human%20Activity%20Recognition/active_learning_dashboard/.dart_tool/flutter_build/dart_plugin_registrant.dart --source package:flutter/src/dart_plugin_registrant.dart -Dflutter.dart_plugin_registrant=file:///C:/Users/dell/Desktop/Dashboard%20for%20Active%20Learning%20and%20Human%20Activity%20Recognition/active_learning_dashboard/.dart_tool/flutter_build/dart_plugin_registrant.dart --verbosity=error package:active_learning_dashboard/main.dart
+[+1497 ms] [+1495 ms] lib/features/auth/screens/login_screen.dart(68,9): error G6814800A: Expected a class member, but got ')'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         );
+[        ]   [        ]         ^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(68,10): error G6814800A: Expected a class member, but got ';'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         );
+[        ]   [        ]          ^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(70,9): error G6814800A: Expected a class member, but got 'if'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) {
+[        ]   [        ]         ^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(70,12): error G25387D61: Expected an identifier, but got '('. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try inserting an identifier before '('.
+[        ]   [        ]         if (mounted) {
+[        ]   [        ]            ^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(82,9): error GC606EFBD: 'catch' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]   [        ]       } catch (e) {
+[        ]   [        ]         ^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(84,9): error G181DF65D: 'finally' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]   [        ]       } finally {
+[        ]   [        ]         ^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(84,9): error G3763787C: A function declaration needs an explicit list of parameters. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try adding a parameter list to the function declaration.
+[        ]   [        ]       } finally {
+[        ]   [        ]         ^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(87,5): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     });
+[        ]   [        ]     ^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(87,6): error G85CCD27E: Expected a declaration, but got ')'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     });
+[        ]   [        ]      ^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(87,7): error G5BADBE1C: Unexpected token ';'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     });
+[        ]   [        ]       ^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(88,3): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]   }
+[        ]   [        ]   ^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(262,1): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] }
+[        ]   [        ] ^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(17,7): error G76B49859: The non-abstract class '_LoginScreenState' is missing implementations for these members: [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]  - State.build
+[        ]   [        ] Try to either
+[        ]   [        ]  - provide an implementation,
+[        ]   [        ]  - inherit an implementation from a superclass or mixin,
+[        ]   [        ]  - mark the class as abstract, or
+[        ]   [        ]  - provide a 'noSuchMethod' implementation.
+[        ]   [        ] class _LoginScreenState extends State<LoginScreen> {
+[        ]   [        ]       ^^^^^^^^^^^^^^^^^
+[        ]   [        ] /C:/src/flutter/packages/flutter/lib/src/widgets/framework.dart:1461:10: Context: 'State.build' is defined here.
+[        ]   [        ]   Widget build(BuildContext context);
+[        ]   [        ]          ^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(36,9): error GE5CFE876: The method '_startAutoVerify' isn't defined for the type '_LoginScreenState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]  - '_LoginScreenState' is from 'package:active_learning_dashboard/features/auth/screens/login_screen.dart' ('lib/features/auth/screens/login_screen.dart').
+[        ]   [        ] Try correcting the name to the name of an existing method, or defining a method named '_startAutoVerify'.
+[        ]   [        ]         _startAutoVerify();
+[        ]   [        ]         ^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(85,13): error GC9768DF9: Undefined name 'mounted'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]   [        ]             ^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(85,37): error GC3CEBF4A: Setter not found: '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]   [        ]                                     ^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(85,22): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]   [        ]                      ^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(91,9): error GC9768DF9: Undefined name '_formKey'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     if (_formKey.currentState!.validate()) {
+[        ]   [        ]         ^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(92,22): error GC3CEBF4A: Setter not found: '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]       setState(() => _isVerifying = true);
+[        ]   [        ]                      ^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(92,7): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]       setState(() => _isVerifying = true);
+[        ]   [        ]       ^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(94,46): error GC9768DF9: Undefined name '_usernameController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]       final result = await authService.login(_usernameController.text, password: _passwordController.text);
+[        ]   [        ]                                              ^^^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(94,82): error GC9768DF9: Undefined name '_passwordController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]       final result = await authService.login(_usernameController.text, password: _passwordController.text);
+[        ]   [        ]                                                                                  ^^^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(95,22): error GC3CEBF4A: Setter not found: '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]       setState(() => _isVerifying = false);
+[        ]   [        ]                      ^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(95,7): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]       setState(() => _isVerifying = false);
+[        ]   [        ]       ^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(97,11): error GC9768DF9: Undefined name 'mounted'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]       if (mounted) {
+[        ]   [        ]           ^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(100,13): error GC9768DF9: Undefined name 'context'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]             context,
+[        ]   [        ]             ^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(104,32): error GC9768DF9: Undefined name 'context'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]           ScaffoldMessenger.of(context).showSnackBar(
+[        ]   [        ]                                ^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(159,26): error GC9768DF9: Undefined name '_formKey'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                     key: _formKey,
+[        ]   [        ]                          ^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(172,39): error GC9768DF9: Undefined name '_usernameController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                           controller: _usernameController,
+[        ]   [        ]                                       ^^^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(181,30): error GC9768DF9: Undefined name '_isFaceLoginActive'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                         if (!_isFaceLoginActive) ...[
+[        ]   [        ]                              ^^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(183,41): error GC9768DF9: Undefined name '_passwordController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                             controller: _passwordController,
+[        ]   [        ]                                         ^^^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(194,40): error GC9768DF9: Undefined name '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                             onPressed: _isVerifying ? null : _handleLogin,
+[        ]   [        ]                                        ^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(196,36): error GC9768DF9: Undefined name '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                             child: _isVerifying
+[        ]   [        ]                                    ^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(228,38): error GC9768DF9: Undefined name '_toggleFaceLogin'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                           onPressed: _toggleFaceLogin,
+[        ]   [        ]                                      ^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(230,38): error GC9768DF9: Undefined name '_isFaceLoginActive'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                           icon: Icon(_isFaceLoginActive ? Icons.close : Icons.face),
+[        ]   [        ]                                      ^^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/login_screen.dart(231,39): error GC9768DF9: Undefined name '_isFaceLoginActive'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                           label: Text(_isFaceLoginActive ? 'Cancel Face Login' : 'Login with Face ID'),
+[        ]   [        ]                                       ^^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(56,9): error G6814800A: Expected a class member, but got 'if'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) {
+[        ]   [        ]         ^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(56,12): error G25387D61: Expected an identifier, but got '('. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try inserting an identifier before '('.
+[        ]   [        ]         if (mounted) {
+[        ]   [        ]            ^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(73,9): error GC606EFBD: 'catch' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]   [        ]       } catch (e) {
+[        ]   [        ]         ^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(75,9): error G181DF65D: 'finally' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]   [        ]       } finally {
+[        ]   [        ]         ^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(75,9): error G3763787C: A function declaration needs an explicit list of parameters. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try adding a parameter list to the function declaration.
+[        ]   [        ]       } finally {
+[        ]   [        ]         ^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(78,5): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     });
+[        ]   [        ]     ^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(78,6): error G85CCD27E: Expected a declaration, but got ')'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     });
+[        ]   [        ]      ^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(78,7): error G5BADBE1C: Unexpected token ';'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     });
+[        ]   [        ]       ^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(79,3): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]   }
+[        ]   [        ]   ^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(200,1): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] }
+[        ]   [        ] ^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(15,7): error G76B49859: The non-abstract class '_RegisterScreenState' is missing implementations for these members: [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]  - State.build
+[        ]   [        ] Try to either
+[        ]   [        ]  - provide an implementation,
+[        ]   [        ]  - inherit an implementation from a superclass or mixin,
+[        ]   [        ]  - mark the class as abstract, or
+[        ]   [        ]  - provide a 'noSuchMethod' implementation.
+[        ]   [        ] class _RegisterScreenState extends State<RegisterScreen> {
+[        ]   [        ]       ^^^^^^^^^^^^^^^^^^^^
+[        ]   [        ] /C:/src/flutter/packages/flutter/lib/src/widgets/framework.dart:1461:10: Context: 'State.build' is defined here.
+[        ]   [        ]   Widget build(BuildContext context);
+[        ]   [        ]          ^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(37,9): error GE5CFE876: The method '_startAutoCapture' isn't defined for the type '_RegisterScreenState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]  - '_RegisterScreenState' is from 'package:active_learning_dashboard/features/auth/screens/register_screen.dart' ('lib/features/auth/screens/register_screen.dart').
+[        ]   [        ] Try correcting the name to the name of an existing method, or defining a method named '_startAutoCapture'.
+[        ]   [        ]         _startAutoCapture();
+[        ]   [        ]         ^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(76,13): error GC9768DF9: Undefined name 'mounted'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) setState(() => _isRegistering = false);
+[        ]   [        ]             ^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(76,37): error GC3CEBF4A: Setter not found: '_isRegistering'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) setState(() => _isRegistering = false);
+[        ]   [        ]                                     ^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(76,22): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) setState(() => _isRegistering = false);
+[        ]   [        ]                      ^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(82,9): error GC9768DF9: Undefined name '_formKey'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     if (_formKey.currentState!.validate()) {
+[        ]   [        ]         ^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(83,22): error GC3CEBF4A: Setter not found: '_showCamera'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]       setState(() => _showCamera = true);
+[        ]   [        ]                      ^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(83,7): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]       setState(() => _showCamera = true);
+[        ]   [        ]       ^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(84,7): error G311314CC: Method not found: '_initializeCamera'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]       _initializeCamera();
+[        ]   [        ]       ^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(110,26): error GC9768DF9: Undefined name '_showCamera'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                   child: _showCamera 
+[        ]   [        ]                          ^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(125,31): error GC9768DF9: Undefined name '_isRegistering'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                           if (_isRegistering)
+[        ]   [        ]                               ^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(130,31): error GC9768DF9: Undefined name '_cameraService'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                               _cameraService.stopStream();
+[        ]   [        ]                               ^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(131,46): error GC3CEBF4A: Setter not found: '_showCamera'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                               setState(() => _showCamera = false);
+[        ]   [        ]                                              ^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(131,31): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                               setState(() => _showCamera = false);
+[        ]   [        ]                               ^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(138,30): error GC9768DF9: Undefined name '_formKey'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                         key: _formKey,
+[        ]   [        ]                              ^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(151,43): error GC9768DF9: Undefined name '_nameController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                               controller: _nameController,
+[        ]   [        ]                                           ^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(161,43): error GC9768DF9: Undefined name '_passwordController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                               controller: _passwordController,
+[        ]   [        ]                                           ^^^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(186,15): error GC9768DF9: Undefined name '_showCamera'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]           if (_showCamera)
+[        ]   [        ]               ^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(191,24): error GC9768DF9: Undefined name '_isCameraInitialized'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                 child: _isCameraInitialized
+[        ]   [        ]                        ^^^^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/features/auth/screens/register_screen.dart(192,37): error GC9768DF9: Undefined name '_cameraService'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                     ? CameraPreview(_cameraService.controller!)
+[        ]   [        ]                                     ^^^^^^^^^^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(50,9): error G6814800A: Expected a class member, but got 'if'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) {
+[        ]   [        ]         ^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(50,12): error G25387D61: Expected an identifier, but got '('. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try inserting an identifier before '('.
+[        ]   [        ]         if (mounted) {
+[        ]   [        ]            ^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(65,9): error GC606EFBD: 'catch' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]   [        ]       } catch (e) {
+[        ]   [        ]         ^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(67,9): error G181DF65D: 'finally' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try renaming this to be an identifier that isn't a keyword.
+[        ]   [        ]       } finally {
+[        ]   [        ]         ^^^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(67,9): error G3763787C: A function declaration needs an explicit list of parameters. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] Try adding a parameter list to the function declaration.
+[        ]   [        ]       } finally {
+[        ]   [        ]         ^^^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(70,5): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     });
+[        ]   [        ]     ^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(70,6): error G85CCD27E: Expected a declaration, but got ')'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     });
+[        ]   [        ]      ^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(70,7): error G5BADBE1C: Unexpected token ';'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]     });
+[        ]   [        ]       ^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(71,3): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]   }
+[        ]   [        ]   ^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(105,1): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] }
+[        ]   [        ] ^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(16,7): error G76B49859: The non-abstract class '_LogoutDialogState' is missing implementations for these members: [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]  - State.build
+[        ]   [        ] Try to either
+[        ]   [        ]  - provide an implementation,
+[        ]   [        ]  - inherit an implementation from a superclass or mixin,
+[        ]   [        ]  - mark the class as abstract, or
+[        ]   [        ]  - provide a 'noSuchMethod' implementation.
+[        ]   [        ] class _LogoutDialogState extends State<LogoutDialog> {
+[        ]   [        ]       ^^^^^^^^^^^^^^^^^^
+[        ]   [        ] /C:/src/flutter/packages/flutter/lib/src/widgets/framework.dart:1461:10: Context: 'State.build' is defined here.
+[        ]   [        ]   Widget build(BuildContext context);
+[        ]   [        ]          ^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(33,9): error GE5CFE876: The method '_startAutoVerify' isn't defined for the type '_LogoutDialogState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]  - '_LogoutDialogState' is from 'package:active_learning_dashboard/shared/widgets/logout_dialog.dart' ('lib/shared/widgets/logout_dialog.dart').
+[        ]   [        ] Try correcting the name to the name of an existing method, or defining a method named '_startAutoVerify'.
+[        ]   [        ]         _startAutoVerify();
+[        ]   [        ]         ^^^^^^^^^^^^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(68,13): error GC9768DF9: Undefined name 'mounted'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]   [        ]             ^^^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(68,37): error GC3CEBF4A: Setter not found: '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]   [        ]                                     ^^^^^^^^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(68,22): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]         if (mounted) setState(() => _isVerifying = false);
+[        ]   [        ]                      ^^^^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(84,20): error GC9768DF9: Undefined name '_isCameraInitialized'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]             child: _isCameraInitialized
+[        ]   [        ]                    ^^^^^^^^^^^^^^^^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(85,33): error GC9768DF9: Undefined name '_cameraService'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]                 ? CameraPreview(_cameraService.controller!)
+[        ]   [        ]                                 ^^^^^^^^^^^^^^
+[        ] [        ] lib/shared/widgets/logout_dialog.dart(90,15): error GC9768DF9: Undefined name '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ]           if (_isVerifying)
+[        ]   [        ]               ^^^^^^^^^^^^
+[ +300 ms]   [ +300 ms] Persisting file store
+[  +17 ms]   [  +16 ms] Done persisting file store
+[   +8 ms]   [   +8 ms] Target kernel_snapshot_program failed: Exception
+[   +1 ms]              #0      KernelSnapshot.build (package:flutter_tools/src/build_system/targets/common.dart:289:7)
+[        ]              <asynchronous suspension>
+[        ]              #1      _BuildInstance._invokeInternal (package:flutter_tools/src/build_system/build_system.dart:873:9)
+[        ]              <asynchronous suspension>
+[        ]              #2      Future.wait.<anonymous closure> (dart:async/future.dart:546:21)
+[        ]              <asynchronous suspension>
+[        ]              #3      _BuildInstance.invokeTarget (package:flutter_tools/src/build_system/build_system.dart:811:32)
+[        ]              <asynchronous suspension>
+[        ]              #4      FlutterBuildSystem.build (package:flutter_tools/src/build_system/build_system.dart:631:16)
+[        ]              <asynchronous suspension>
+[        ]              #5      AssembleCommand.runCommand (package:flutter_tools/src/commands/assemble.dart:361:32)
+[        ]              <asynchronous suspension>
+[        ]              #6      FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1559:27)
+[        ]              <asynchronous suspension>
+[        ]              #7      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #8      CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+[        ]              <asynchronous suspension>
+[        ]              #9      FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:487:9)
+[        ]              <asynchronous suspension>
+[        ]              #10     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #11     FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:422:5)
+[        ]              <asynchronous suspension>
+[        ]              #12     run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:104:11)
+[        ]              <asynchronous suspension>
+[        ]              #13     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #14     main (package:flutter_tools/executable.dart:103:3)
+[        ]              <asynchronous suspension>
+[   +9 ms]   [  +13 ms] "flutter assemble" took 7,323ms.
+[ +132 ms]   [ +132 ms] 
+[        ]              #0      throwToolExit (package:flutter_tools/src/base/common.dart:34:3)
+[        ]              #1      AssembleCommand.runCommand (package:flutter_tools/src/commands/assemble.dart:379:7)
+[        ]              <asynchronous suspension>
+[        ]              #2      FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1559:27)
+[        ]              <asynchronous suspension>
+[        ]              #3      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #4      CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+[        ]              <asynchronous suspension>
+[        ]              #5      FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:487:9)
+[        ]              <asynchronous suspension>
+[        ]              #6      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #7      FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:422:5)
+[        ]              <asynchronous suspension>
+[        ]              #8      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:104:11)
+[        ]              <asynchronous suspension>
+[        ]   [        ] Running 1 shutdown hook
+[        ]              #9      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #10     main (package:flutter_tools/executable.dart:103:3)
+[        ]              <asynchronous suspension>
+[        ]   [   +1 ms] Shutdown hooks complete
+[ +265 ms]   [ +265 ms] exiting with code 1
+[ +114 ms] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(254,5): error MSB8066: Custom build for 'C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\CMakeFiles\09eb0b6df220c7747e64cd832e17e62d\flutter_windows.dll.rule;C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\CMakeFiles\397dbb8a0b7bd1df506c820ac6f5474d\flutter_assemble.rule' exited with code 1. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[  +10 ms] Done Building Project "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj" (default targets) -- FAILED.
+[   +1 ms] Done Building Project "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\runner\active_learning_dashboard.vcxproj" (default targets) -- FAILED.
+[  +87 ms] Done Building Project "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\ALL_BUILD.vcxproj" (default targets) -- FAILED.
+[        ] Done Building Project "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\INSTALL.vcxproj" (default targets) -- FAILED.
+[   +5 ms] Build FAILED.
+[   +1 ms] "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\INSTALL.vcxproj" (default target) (1) ->
+[        ] "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\ALL_BUILD.vcxproj" (default target) (3) ->
+[        ] "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\runner\active_learning_dashboard.vcxproj" (default target) (4) ->
+[        ] "C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj" (default target) (5) ->
+[        ] (CustomBuild target) -> 
+[        ]   [+1495 ms] lib/features/auth/screens/login_screen.dart(68,9): error G6814800A: Expected a class member, but got ')'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(68,10): error G6814800A: Expected a class member, but got ';'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(70,9): error G6814800A: Expected a class member, but got 'if'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(70,12): error G25387D61: Expected an identifier, but got '('. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(82,9): error GC606EFBD: 'catch' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(84,9): error G181DF65D: 'finally' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(84,9): error G3763787C: A function declaration needs an explicit list of parameters. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(87,5): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(87,6): error G85CCD27E: Expected a declaration, but got ')'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(87,7): error G5BADBE1C: Unexpected token ';'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(88,3): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(262,1): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(17,7): error G76B49859: The non-abstract class '_LoginScreenState' is missing implementations for these members: [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(36,9): error GE5CFE876: The method '_startAutoVerify' isn't defined for the type '_LoginScreenState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(85,13): error GC9768DF9: Undefined name 'mounted'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(85,37): error GC3CEBF4A: Setter not found: '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(85,22): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(91,9): error GC9768DF9: Undefined name '_formKey'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(92,22): error GC3CEBF4A: Setter not found: '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(92,7): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(94,46): error GC9768DF9: Undefined name '_usernameController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(94,82): error GC9768DF9: Undefined name '_passwordController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(95,22): error GC3CEBF4A: Setter not found: '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(95,7): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(97,11): error GC9768DF9: Undefined name 'mounted'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(100,13): error GC9768DF9: Undefined name 'context'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(104,32): error GC9768DF9: Undefined name 'context'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(159,26): error GC9768DF9: Undefined name '_formKey'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(172,39): error GC9768DF9: Undefined name '_usernameController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(181,30): error GC9768DF9: Undefined name '_isFaceLoginActive'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(183,41): error GC9768DF9: Undefined name '_passwordController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(194,40): error GC9768DF9: Undefined name '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(196,36): error GC9768DF9: Undefined name '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(228,38): error GC9768DF9: Undefined name '_toggleFaceLogin'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(230,38): error GC9768DF9: Undefined name '_isFaceLoginActive'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/login_screen.dart(231,39): error GC9768DF9: Undefined name '_isFaceLoginActive'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(56,9): error G6814800A: Expected a class member, but got 'if'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(56,12): error G25387D61: Expected an identifier, but got '('. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(73,9): error GC606EFBD: 'catch' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(75,9): error G181DF65D: 'finally' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(75,9): error G3763787C: A function declaration needs an explicit list of parameters. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(78,5): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(78,6): error G85CCD27E: Expected a declaration, but got ')'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(78,7): error G5BADBE1C: Unexpected token ';'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(79,3): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(200,1): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(15,7): error G76B49859: The non-abstract class '_RegisterScreenState' is missing implementations for these members: [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(37,9): error GE5CFE876: The method '_startAutoCapture' isn't defined for the type '_RegisterScreenState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(76,13): error GC9768DF9: Undefined name 'mounted'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(76,37): error GC3CEBF4A: Setter not found: '_isRegistering'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(76,22): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(82,9): error GC9768DF9: Undefined name '_formKey'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(83,22): error GC3CEBF4A: Setter not found: '_showCamera'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(83,7): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(84,7): error G311314CC: Method not found: '_initializeCamera'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(110,26): error GC9768DF9: Undefined name '_showCamera'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(125,31): error GC9768DF9: Undefined name '_isRegistering'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(130,31): error GC9768DF9: Undefined name '_cameraService'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(131,46): error GC3CEBF4A: Setter not found: '_showCamera'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(131,31): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(138,30): error GC9768DF9: Undefined name '_formKey'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(151,43): error GC9768DF9: Undefined name '_nameController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(161,43): error GC9768DF9: Undefined name '_passwordController'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(186,15): error GC9768DF9: Undefined name '_showCamera'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(191,24): error GC9768DF9: Undefined name '_isCameraInitialized'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/features/auth/screens/register_screen.dart(192,37): error GC9768DF9: Undefined name '_cameraService'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(50,9): error G6814800A: Expected a class member, but got 'if'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(50,12): error G25387D61: Expected an identifier, but got '('. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(65,9): error GC606EFBD: 'catch' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(67,9): error G181DF65D: 'finally' can't be used as an identifier because it's a keyword. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(67,9): error G3763787C: A function declaration needs an explicit list of parameters. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(70,5): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(70,6): error G85CCD27E: Expected a declaration, but got ')'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(70,7): error G5BADBE1C: Unexpected token ';'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(71,3): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(105,1): error G85CCD27E: Expected a declaration, but got '}'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(16,7): error G76B49859: The non-abstract class '_LogoutDialogState' is missing implementations for these members: [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(33,9): error GE5CFE876: The method '_startAutoVerify' isn't defined for the type '_LogoutDialogState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(68,13): error GC9768DF9: Undefined name 'mounted'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(68,37): error GC3CEBF4A: Setter not found: '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(68,22): error G311314CC: Method not found: 'setState'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(84,20): error GC9768DF9: Undefined name '_isCameraInitialized'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(85,33): error GC9768DF9: Undefined name '_cameraService'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [        ] lib/shared/widgets/logout_dialog.dart(90,15): error GC9768DF9: Undefined name '_isVerifying'. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(254,5): error MSB8066: Custom build for 'C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\CMakeFiles\09eb0b6df220c7747e64cd832e17e62d\flutter_windows.dll.rule;C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\CMakeFiles\397dbb8a0b7bd1df506c820ac6f5474d\flutter_assemble.rule' exited with code 1. [C:\Users\dell\Desktop\Dashboard for Active Learning and Human Activity Recognition\active_learning_dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]     0 Warning(s)
+[        ]     85 Error(s)
+[        ] Time Elapsed 00:00:10.93
+[  +42 ms] Building Windows application... (completed in 12.5s)
+[        ] Error: Build process failed.
+[   +2 ms] "flutter run" took 13,590ms.
+[  +45 ms] 
+           #0      throwToolExit (package:flutter_tools/src/base/common.dart:34:3)
+           #1      RunCommand.runCommand (package:flutter_tools/src/commands/run.dart:897:9)
+           <asynchronous suspension>
+           #2      FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1559:27)
+           <asynchronous suspension>
+           #3      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #4      CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+           <asynchronous suspension>
+           #5      FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:487:9)
+           <asynchronous suspension>
+           #6      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #7      FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:422:5)
+           <asynchronous suspension>
+           #8      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:104:11)
+           <asynchronous suspension>
+           #9      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #10     main (package:flutter_tools/executable.dart:103:3)
+           <asynchronous suspension>
+
+
+[        ] Running 3 shutdown hooks
+[   +8 ms] Shutdown hooks complete
+[ +274 ms] exiting with code 1
