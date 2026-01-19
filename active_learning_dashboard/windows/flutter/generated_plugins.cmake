@@ -3,7 +3,12 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
+<<<<<<< HEAD
   camera_windows
+=======
+  permission_handler_windows
+  video_player_win
+>>>>>>> origin/dashboard-final-integration
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST

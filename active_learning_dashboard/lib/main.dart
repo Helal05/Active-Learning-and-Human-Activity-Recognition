@@ -31,6 +31,11 @@ class _ActiveLearningAppState extends State<ActiveLearningApp> {
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
       themeMode: _themeMode,
+<<<<<<< HEAD
+=======
+      // Temporary: Skip login for testing
+      // home: DashboardLayout(onThemeToggle: _toggleTheme),
+>>>>>>> origin/dashboard-final-integration
       home: const LoginScreen(),
     );
   }

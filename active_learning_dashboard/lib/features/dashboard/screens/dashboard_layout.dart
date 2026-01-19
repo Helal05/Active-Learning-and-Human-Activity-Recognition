@@ -3,6 +3,10 @@ import '../../../shared/widgets/app_sidebar.dart';
 import '../../../shared/widgets/app_header.dart';
 import 'overview_screen.dart';
 import 'monitoring_screen.dart';
+<<<<<<< HEAD
+=======
+import 'reports_screen.dart';
+>>>>>>> origin/dashboard-final-integration
 import '../../active_learning/screens/active_learning_screen.dart';
 import '../../history/screens/history_screen.dart';
 
@@ -21,6 +25,10 @@ class _DashboardLayoutState extends State<DashboardLayout> {
   final List<Widget> _screens = [
     const OverviewScreen(),
     const MonitoringScreen(),
+<<<<<<< HEAD
+=======
+    const ReportsScreen(),
+>>>>>>> origin/dashboard-final-integration
     const ActiveLearningScreen(),
     const HistoryScreen(),
     const Center(child: Text('Settings Screen')),

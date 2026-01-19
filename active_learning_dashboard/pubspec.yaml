@@ -1,5 +1,6 @@
 name: active_learning_dashboard
 description: "A new Flutter project."
+<<<<<<< HEAD
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -43,10 +44,33 @@ dependencies:
   camera: ^0.11.3
   camera_windows: ^0.2.6+4
   path_provider: ^2.1.5
+=======
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.4.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  lucide_icons: ^0.257.0
+  google_fonts: ^6.2.1
+  camera: ^0.11.0+2
+  permission_handler: ^11.3.1
+  fl_chart: ^0.69.2
+  file_picker: ^8.1.6
+  video_player: ^2.8.2
+  chewie: ^1.7.5
+  timeago: ^3.6.1
+  video_player_win: ^3.2.2
+>>>>>>> origin/dashboard-final-integration
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+<<<<<<< HEAD
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
@@ -96,3 +120,9 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+=======
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+>>>>>>> origin/dashboard-final-integration

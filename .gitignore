@@ -1,0 +1,43 @@
+# Large Media & Models
+*.mp3
+*.mp4
+*.avi
+*.mkv
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.dill
+Active Learning and Human Activity Recognition.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+tkinter_facereco_app-main/venv/
+tkinter_facereco_app-main/__pycache__/
+instance/
+.pytest_cache/
+
+# Flutter
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.packages
+active_learning_dashboard/build/
+active_learning_dashboard/.dart_tool/
+active_learning_dashboard/.flutter-plugins
+active_learning_dashboard/.flutter-plugins-dependencies
+active_learning_dashboard/.pub-cache/
+active_learning_dashboard/.packages
+active_learning_dashboard/windows/flutter/ephemeral/
+
+# OS & Misc
+.DS_Store
+Thumbs.db
+nul

@@ -1,0 +1,10 @@
+flask
+flask-cors
+opencv-python
+numpy
+ultralytics
+shapely
+requests
+ollama
+langgraph
+langchain-ollama

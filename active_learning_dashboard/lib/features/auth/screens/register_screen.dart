@@ -17,6 +17,10 @@ class RegisterScreen extends StatefulWidget {
 class _RegisterScreenState extends State<RegisterScreen> {
   final _formKey = GlobalKey<FormState>();
   final _nameController = TextEditingController();
+<<<<<<< HEAD
+=======
+  final _emailController = TextEditingController();
+>>>>>>> origin/dashboard-final-integration
   final _passwordController = TextEditingController();
   
   final _cameraService = CameraService();
@@ -66,6 +70,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
         final result = await authService.register(
           _nameController.text, 
           _passwordController.text,
+<<<<<<< HEAD
+=======
+          email: _emailController.text,
+>>>>>>> origin/dashboard-final-integration
           imageData: imageData,
           width: 0,
           height: 0
@@ -101,6 +109,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
   void dispose() {
     _cameraService.stopRemoteStream();
     _nameController.dispose();
+<<<<<<< HEAD
+=======
+    _emailController.dispose();
+>>>>>>> origin/dashboard-final-integration
     _passwordController.dispose();
     super.dispose();
   }
@@ -182,7 +194,33 @@ class _RegisterScreenState extends State<RegisterScreen> {
                                 prefixIcon: Icon(Icons.person),
                                 border: OutlineInputBorder(),
                               ),
+<<<<<<< HEAD
                               validator: (value) => value?.isEmpty ?? true ? 'Required' : null,
+=======
+                              validator: (value) {
+                                if (value == null || value.isEmpty) return 'Required';
+                                if (value.length < 3) return 'Name must be at least 3 characters';
+                                return null;
+                              },
+                            ),
+                            const SizedBox(height: 16),
+                            TextFormField(
+                              controller: _emailController,
+                              keyboardType: TextInputType.emailAddress,
+                              decoration: const InputDecoration(
+                                labelText: 'Email Address',
+                                prefixIcon: Icon(Icons.email),
+                                border: OutlineInputBorder(),
+                              ),
+                              validator: (value) {
+                                if (value == null || value.isEmpty) return 'Required';
+                                final emailRegex = RegExp(r"^[a-zA-Z0-9.a-zA-Z0-9.!#$%&'*+-/=?^_`{|}~]+@[a-zA-Z0-9]+\.[a-zA-Z]+");
+                                if (!emailRegex.hasMatch(value)) {
+                                  return 'Enter a valid email (e.g., user@example.com)';
+                                }
+                                return null;
+                              },
+>>>>>>> origin/dashboard-final-integration
                             ),
                             const SizedBox(height: 16),
                             TextFormField(
@@ -193,7 +231,19 @@ class _RegisterScreenState extends State<RegisterScreen> {
                                 prefixIcon: Icon(Icons.lock),
                                 border: OutlineInputBorder(),
                               ),
+<<<<<<< HEAD
                               validator: (value) => value?.isEmpty ?? true ? 'Required' : null,
+=======
+                              validator: (value) {
+                                if (value == null || value.isEmpty) return 'Required';
+                                if (value.length < 8) return 'Must be at least 8 characters';
+                                if (!value.contains(RegExp(r'[A-Z]'))) return 'Must contain at least one uppercase letter';
+                                if (!value.contains(RegExp(r'[a-z]'))) return 'Must contain at least one lowercase letter';
+                                if (!value.contains(RegExp(r'[0-9]'))) return 'Must contain at least one number';
+                                if (!value.contains(RegExp(r'[!@#$%^&*(),.?":{}|<>]'))) return 'Must contain at least one special character';
+                                return null;
+                              },
+>>>>>>> origin/dashboard-final-integration
                             ),
                             const SizedBox(height: 32),
                             FilledButton(

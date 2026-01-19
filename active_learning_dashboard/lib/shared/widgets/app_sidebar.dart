@@ -43,10 +43,18 @@ class AppSidebar extends StatelessWidget {
               const SizedBox(height: 12),
               _buildNavItem(context, 'Dashboard', LucideIcons.trendingUp, 0),
               _buildNavItem(context, 'Monitoring', LucideIcons.activity, 1),
+<<<<<<< HEAD
               _buildNavItem(context, 'Active Learning', LucideIcons.brainCircuit, 2),
               _buildNavItem(context, 'History', LucideIcons.history, 3),
               const Divider(height: 32, thickness: 1),
               _buildNavItem(context, 'Settings', LucideIcons.settings, 4),
+=======
+              _buildNavItem(context, 'AI Reports', LucideIcons.fileText, 2),
+              _buildNavItem(context, 'Active Learning', LucideIcons.brainCircuit, 3),
+              _buildNavItem(context, 'History', LucideIcons.history, 4),
+              const Divider(height: 32, thickness: 1),
+              _buildNavItem(context, 'Settings', LucideIcons.settings, 5),
+>>>>>>> origin/dashboard-final-integration
             ],
           ),
         ),

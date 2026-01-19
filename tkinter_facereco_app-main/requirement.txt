@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 pandas
 streamlit
 langchain
@@ -6,3 +7,20 @@ langchain_google_genai
 faiss-cpu
 google-cloud
 groq
+=======
+flask
+flask-cors
+opencv-python
+face-recognition
+pandas
+numpy
+dlib
+cmake
+ultralytics
+langgraph
+ollama
+pillow
+torch
+torchvision
+
+>>>>>>> origin/dashboard-final-integration

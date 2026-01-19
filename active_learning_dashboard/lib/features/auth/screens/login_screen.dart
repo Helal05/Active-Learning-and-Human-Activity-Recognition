@@ -87,10 +87,17 @@ class _LoginScreenState extends State<LoginScreen> {
               MaterialPageRoute(builder: (context) => DashboardLayout(onThemeToggle: () {})),
             );
             // Show feedback for failure
+<<<<<<< HEAD
             if (result['message'] == "User not found." || 
                 result['message'] == "Incorrect password." || 
                 result['message'] == "Corrupted registered face." ||
                 result['message'] == "User face data not found.") {
+=======
+            if (result['message'] == "User not found" || 
+                result['message'] == "Incorrect password" || 
+                result['message'] == "Corrupted saved face data" ||
+                result['message'] == "No registered face data") {
+>>>>>>> origin/dashboard-final-integration
               
               // Critical errors: Stop scanning and show error
               await _cameraService.stopRemoteStream();
