@@ -6,6 +6,7 @@ from ultralytics import YOLO
 import numpy as np
 from typing import List, Dict, Tuple, Optional
 from logger import setup_logger
+from yolo_detector import normalize_class_name
 import torch
 
 logger = setup_logger("PoseDetector")
@@ -112,10 +113,17 @@ class UnifiedDetector:
         for r in det_results:
             for box in r.boxes:
                 cls_id = int(box.cls)
-                cls_name = r.names[cls_id]
+                raw_cls_name = r.names[cls_id]
+                cls_name = normalize_class_name(raw_cls_name)  # ✅ Apply normalization
                 conf = float(box.conf)
                 bbox = box.xyxy[0].tolist()
-                detections.append({"class_id": cls_id, "class_name": cls_name, "confidence": conf, "bbox": bbox})
+                detections.append({
+                    "class_id": cls_id, 
+                    "class_name": cls_name,  # normalized name
+                    "raw_class_name": raw_cls_name,  # keep original for debugging
+                    "confidence": conf, 
+                    "bbox": bbox
+                })
 
         pose_results = self._predict_safe(self.pose_model, frame)
 

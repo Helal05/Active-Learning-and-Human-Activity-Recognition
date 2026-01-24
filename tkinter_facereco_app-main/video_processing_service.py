@@ -133,12 +133,14 @@ class UnifiedDetector:
         for r in det_results:
             for box in r.boxes:
                 cls_id = int(box.cls)
-                cls_name = r.names[cls_id]
+                raw_cls_name = r.names[cls_id]
+                cls_name = normalize_class_name(raw_cls_name)  # ✅ Apply normalization
                 conf = float(box.conf)
                 bbox = box.xyxy[0].tolist()
                 detections.append({
                     "class_id": cls_id,
-                    "class_name": cls_name,
+                    "class_name": cls_name,  # Normalized name
+                    "raw_class_name": raw_cls_name,  # Original for debugging
                     "confidence": conf,
                     "bbox": bbox
                 })
@@ -244,10 +246,74 @@ class HARBuffer:
 
 # ==================== Rules Engine ====================
 
+# PPE Class Definitions (Enhanced - sync with models_and_agent/rules.py)
 PERSON_CLASSES = {"person"}
-HELMET_CLASSES = {"helmet", "hardhat"}
-VEST_CLASSES = {"vest", "safety_vest"}
-PHONE_CLASSES = {"cell phone", "phone"}
+
+HELMET_CLASSES = {"helmet", "hardhat", "hard hat", "safety helmet", "safety_helmet"}
+VEST_CLASSES = {"vest", "safety_vest", "high_vis_vest", "hi-vis vest", "reflective_vest", "safety vest", "high vis vest"}
+
+GLOVES_CLASSES = {"gloves", "safety_gloves", "work_gloves", "safety gloves", "work gloves"}
+BOOTS_CLASSES = {"safety_boots", "boots", "work_boots", "steel_toe_boots", "safety boots", "steel toe boots"}
+
+GOGGLES_CLASSES = {"goggles", "safety_goggles", "eye_protection", "safety goggles", "eye protection"}
+FACE_SHIELD_CLASSES = {"face_shield", "faceshield", "face shield"}
+MASK_CLASSES = {"mask", "respirator", "n95", "face_mask", "face mask"}
+
+EAR_PROTECTION_CLASSES = {"earmuffs", "ear_plugs", "earplugs", "hearing_protection", "ear muffs", "ear plugs", "hearing protection"}
+HARNESS_CLASSES = {"harness", "safety_harness", "safety harness"}
+
+PHONE_CLASSES = {"cell phone", "phone", "cellphone", "mobile phone"}
+FORKLIFT_CLASSES = {"forklift", "truck"}
+
+# Class Name Normalization (sync with models_and_agent/yolo_detector.py)
+CLASS_ALIASES = {
+    # Helmets
+    "hard hat": "helmet", "hardhat": "helmet", "hard_hat": "helmet",
+    "safety_helmet": "helmet", "safety helmet": "helmet", "helmet": "helmet",
+    
+    # Vests
+    "safety vest": "vest", "safety_vest": "vest", "high vis vest": "vest",
+    "high-vis vest": "vest", "hi-vis vest": "vest", "reflective vest": "vest",
+    "reflective_vest": "vest", "vest": "vest",
+    
+    # Phones
+    "cellphone": "cell phone", "mobile phone": "cell phone", "phone": "cell phone",
+    "cell phone": "cell phone",
+    
+    # Boots
+    "safety boots": "safety_boots", "safety_boots": "safety_boots",
+    "steel toe boots": "safety_boots", "steel_toe_boots": "safety_boots",
+    "work boots": "safety_boots", "work_boots": "safety_boots", "boots": "safety_boots",
+    
+    # Gloves
+    "work gloves": "gloves", "work_gloves": "gloves",
+    "safety gloves": "gloves", "safety_gloves": "gloves", "gloves": "gloves",
+    
+    # Goggles
+    "safety goggles": "goggles", "safety_goggles": "goggles",
+    "eye protection": "goggles", "eye_protection": "goggles", "goggles": "goggles",
+    
+    # Mask
+    "face mask": "mask", "face_mask": "mask", "mask": "mask",
+    "respirator": "mask", "n95": "mask",
+    
+    # Face Shield
+    "face shield": "face_shield", "faceshield": "face_shield", "face_shield": "face_shield",
+    
+    # Ear Protection
+    "ear plugs": "ear_protection", "earplugs": "ear_protection", "ear_plugs": "ear_protection",
+    "ear muffs": "ear_protection", "earmuffs": "ear_protection",
+    "hearing protection": "ear_protection", "hearing_protection": "ear_protection",
+    
+    # Harness
+    "safety harness": "harness", "safety_harness": "harness", "harness": "harness",
+}
+
+def normalize_class_name(name: str) -> str:
+    """Normalize class name using alias map"""
+    n = (name or "").strip().lower().replace("-", " ").replace("_", " ")
+    n = " ".join(n.split())  # Collapse double spaces
+    return CLASS_ALIASES.get(n, (name or "").strip().lower())
 
 def iou(boxA, boxB) -> float:
     """IoU for overlap checking"""
@@ -267,10 +333,12 @@ def evaluate_violations(
     har_states: Optional[List[PersonState]] = None,
 ) -> List[Dict]:
     """Evaluate safety violations based on detections"""
-    persons = []
-    helmets = []
-    vests = []
-    phones = []
+    persons, helmets, vests = [], [], []
+    gloves, boots = [], []
+    goggles, face_shields, masks = [], [], []
+    ear_protection, harnesses = [], []
+    phones, forklifts = [], []
+    laptops = [] # Add laptop detection
 
     for det in detections:
         cls = det["class_name"].lower()
@@ -282,6 +350,8 @@ def evaluate_violations(
             vests.append(det)
         elif cls in PHONE_CLASSES:
             phones.append(det)
+        elif cls == "laptop":  # Add laptop detection
+            laptops.append(det)
 
     violations: List[Dict] = []
 
@@ -320,6 +390,166 @@ def evaluate_violations(
                 "confidence": p.get("confidence", 0.0)
             })
     
+    # PPE Check 3: NO_GLOVES (Mandatory)
+    for p in persons:
+        p_box = p["bbox"]
+        # Assume no gloves unless detected
+        has_gloves = any(iou(p_box, g["bbox"]) > 0.03 for g in gloves)
+        if not has_gloves:
+            violations.append({
+                "frame_id": frame_id,
+                "type": "NO_GLOVES",
+                "severity": "MEDIUM",
+                "description": "Worker without safety gloves detected.",
+                "person_bbox": p_box,
+                "track_id": p.get("track_id"),
+                "confidence": p.get("confidence", 0.0)
+            })
+    
+    # PPE Check 4: NO_SAFETY_BOOTS (Mandatory)
+    for p in persons:
+        p_box = p["bbox"]
+        # Assume no boots unless detected
+        has_boots = any(iou(p_box, b["bbox"]) > 0.03 for b in boots)
+        if not has_boots:
+            violations.append({
+                "frame_id": frame_id,
+                "type": "NO_SAFETY_BOOTS",
+                "severity": "MEDIUM",
+                "description": "Worker without safety boots detected.",
+                "person_bbox": p_box,
+                "track_id": p.get("track_id"),
+                "confidence": p.get("confidence", 0.0)
+            })
+    
+    # PPE Check 5: NO_GOGGLES (Mandatory)
+    for p in persons:
+        p_box = p["bbox"]
+        # Assume no goggles unless detected
+        has_goggles = any(iou(p_box, g["bbox"]) > 0.03 for g in goggles)
+        if not has_goggles:
+            violations.append({
+                "frame_id": frame_id,
+                "type": "NO_GOGGLES",
+                "severity": "MEDIUM",
+                "description": "Worker without safety goggles/eye protection detected.",
+                "person_bbox": p_box,
+                "track_id": p.get("track_id"),
+                "confidence": p.get("confidence", 0.0)
+            })
+    
+    # PPE Check 6: NO_FACE_SHIELD (Mandatory)
+    for p in persons:
+        p_box = p["bbox"]
+        # Assume no face shield unless detected
+        has_face_shield = any(iou(p_box, fs["bbox"]) > 0.03 for fs in face_shields)
+        if not has_face_shield:
+            violations.append({
+                "frame_id": frame_id,
+                "type": "NO_FACE_SHIELD",
+                "severity": "MEDIUM",
+                "description": "Worker without face shield detected.",
+                "person_bbox": p_box,
+                "track_id": p.get("track_id"),
+                "confidence": p.get("confidence", 0.0)
+            })
+    
+    # PPE Check 7: NO_MASK (Mandatory)
+    for p in persons:
+        p_box = p["bbox"]
+        # Assume no mask unless detected
+        has_mask = any(iou(p_box, m["bbox"]) > 0.03 for m in masks)
+        if not has_mask:
+            violations.append({
+                "frame_id": frame_id,
+                "type": "NO_MASK",
+                "severity": "MEDIUM",
+                "description": "Worker without face mask/respirator detected.",
+                "person_bbox": p_box,
+                "track_id": p.get("track_id"),
+                "confidence": p.get("confidence", 0.0)
+            })
+    
+    # PPE Check 8: NO_EAR_PROTECTION (Mandatory)
+    for p in persons:
+        p_box = p["bbox"]
+        # Assume no ear protection unless detected
+        has_ear_protection = any(iou(p_box, ep["bbox"]) > 0.02 for ep in ear_protection)
+        if not has_ear_protection:
+            violations.append({
+                "frame_id": frame_id,
+                "type": "NO_EAR_PROTECTION",
+                "severity": "LOW",
+                "description": "Worker without hearing protection detected.",
+                "person_bbox": p_box,
+                "track_id": p.get("track_id"),
+                "confidence": p.get("confidence", 0.0)
+            })
+    
+    # PPE Check 9: NO_HARNESS (Mandatory)
+    for p in persons:
+        p_box = p["bbox"]
+        # Assume no harness unless detected
+        has_harness = any(iou(p_box, h["bbox"]) > 0.05 for h in harnesses)
+        if not has_harness:
+            violations.append({
+                "frame_id": frame_id,
+                "type": "NO_HARNESS",
+                "severity": "HIGH",
+                "description": "Worker without safety harness detected.",
+                "person_bbox": p_box,
+                "track_id": p.get("track_id"),
+                "confidence": p.get("confidence", 0.0)
+            })
+    
+    # Behavioral Violation: PHONE_USAGE (includes laptops)
+    electronic_devices = phones + laptops  # Combine phones and laptops
+    if len(electronic_devices) > 0:
+        for device in electronic_devices:
+            device_box = device["bbox"]
+            device_type = "laptop" if device in laptops else "phone"
+            for p in persons:
+                p_box = p["bbox"]
+                device_center = ((device_box[0] + device_box[2]) / 2, (device_box[1] + device_box[3]) / 2)
+                person_center = ((p_box[0] + p_box[2]) / 2, (p_box[1] + p_box[3]) / 2)
+                dist = ((device_center[0] - person_center[0])**2 + (device_center[1] - person_center[1])**2) ** 0.5
+                
+                if dist < 150:
+                    violations.append({
+                        "frame_id": frame_id,
+                        "type": "PHONE_USAGE",
+                        "severity": "MEDIUM",
+                        "description": f"Worker using {device_type} in work area detected.",
+                        "person_bbox": p_box,
+                        "track_id": p.get("track_id"),
+                        "phone_bbox": device_box
+                    })
+                    break
+    
+    # Safety Violation: FORKLIFT_PROXIMITY
+    if len(forklifts) > 0:
+        FORKLIFT_CLOSE_PX = 120
+        for p in persons:
+            p_box = p["bbox"]
+            p_center = ((p_box[0] + p_box[2]) / 2, (p_box[1] + p_box[3]) / 2)
+            
+            for f in forklifts:
+                f_box = f["bbox"]
+                f_center = ((f_box[0] + f_box[2]) / 2, (f_box[1] + f_box[3]) / 2)
+                dist = ((p_center[0] - f_center[0])**2 + (p_center[1] - f_center[1])**2) ** 0.5
+                
+                if dist < FORKLIFT_CLOSE_PX:
+                    violations.append({
+                        "frame_id": frame_id,
+                        "type": "FORKLIFT_PROXIMITY",
+                        "severity": "HIGH",
+                        "description": f"Person dangerously close to forklift ({dist:.0f}px).",
+                        "person_bbox": p_box,
+                        "track_id": p.get("track_id"),
+                        "forklift_bbox": f_box,
+                        "distance_px": dist
+                    })
+                    break
     # Rule 3 & 4: NO_GLOVES / NO_SAFETY_BOOTS (using keypoints + optional VLM)
     if keypoints is not None and len(keypoints) > 0:
         persons_with_tracks = [d for d in persons if "track_id" in d]

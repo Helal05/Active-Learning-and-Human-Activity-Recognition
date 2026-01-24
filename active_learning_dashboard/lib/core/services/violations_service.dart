@@ -84,4 +84,56 @@ class ViolationsService {
       return [];
     }
   }
+
+  /// Get violations filtered by type
+  Future<Map<String, dynamic>> getViolationsByType({
+    int hours = 24,
+    String? violationType,
+  }) async {
+    try {
+      final queryParams = {
+        'hours': hours.toString(),
+        if (violationType != null) 'type': violationType,
+      };
+
+      final uri = Uri.parse('$_baseUrl/api/violations/recent')
+          .replace(queryParameters: queryParams);
+
+      final response = await http.get(uri);
+
+      if (response.statusCode == 200) {
+        return jsonDecode(response.body);
+      } else {
+        return {
+          'success': false,
+          'message': 'Server error: ${response.statusCode}'
+        };
+      }
+    } catch (e) {
+      return {'success': false, 'message': 'Connection error: $e'};
+    }
+  }
+
+  /// Get detailed violation statistics grouped by type
+  Future<Map<String, dynamic>> getDetailedViolationStats({
+    int hours = 24,
+  }) async {
+    try {
+      final uri = Uri.parse('$_baseUrl/api/violations/stats')
+          .replace(queryParameters: {'hours': hours.toString()});
+
+      final response = await http.get(uri);
+
+      if (response.statusCode == 200) {
+        return jsonDecode(response.body);
+      } else {
+        return {
+          'success': false,
+          'message': 'Server error: ${response.statusCode}'
+        };
+      }
+    } catch (e) {
+      return {'success': false, 'message': 'Connection error: $e'};
+    }
+  }
 }

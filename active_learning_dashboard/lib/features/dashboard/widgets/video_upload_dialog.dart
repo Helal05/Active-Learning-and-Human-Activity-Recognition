@@ -22,6 +22,7 @@ class _VideoUploadDialogState extends State<VideoUploadDialog> {
   String? _videoId;
   bool _isUploading = false;
   bool _isProcessing = false;
+  bool _isCancelled = false;
   double _uploadProgress = 0.0;
   String? _errorMessage;
   Map<String, dynamic>? _processResult;
@@ -46,8 +47,22 @@ class _VideoUploadDialogState extends State<VideoUploadDialog> {
     }
   }
 
+  void _cancelProcessing() {
+    setState(() {
+      _isCancelled = true;
+      _isUploading = false;
+      _isProcessing = false;
+      _errorMessage = 'Processing cancelled by user';
+    });
+  }
+
   Future<void> _uploadAndProcess() async {
     if (_selectedFile == null) return;
+
+    // Reset cancel flag
+    setState(() {
+      _isCancelled = false;
+    });
 
     // Upload
     setState(() {
@@ -59,6 +74,14 @@ class _VideoUploadDialogState extends State<VideoUploadDialog> {
     try {
       final uploadResult = await _uploadService.uploadVideo(_selectedFile!);
       
+      // Check if cancelled during upload
+      if (_isCancelled) {
+        setState(() {
+          _isUploading = false;
+        });
+        return;
+      }
+      
       if (uploadResult['success'] == true) {
         setState(() {
           _videoId = uploadResult['video_id'];
@@ -68,6 +91,14 @@ class _VideoUploadDialogState extends State<VideoUploadDialog> {
 
         // Process
         final processResult = await _uploadService.processVideo(_videoId!);
+        
+        // Check if cancelled during processing
+        if (_isCancelled) {
+          setState(() {
+            _isProcessing = false;
+          });
+          return;
+        }
         
         setState(() {
           _isProcessing = false;
@@ -86,11 +117,13 @@ class _VideoUploadDialogState extends State<VideoUploadDialog> {
         });
       }
     } catch (e) {
-      setState(() {
-        _isUploading = false;
-        _isProcessing = false;
-        _errorMessage = 'Error: $e';
-      });
+      if (!_isCancelled) {
+        setState(() {
+          _isUploading = false;
+          _isProcessing = false;
+          _errorMessage = 'Error: $e';
+        });
+      }
     }
   }
 
@@ -312,15 +345,32 @@ class _VideoUploadDialogState extends State<VideoUploadDialog> {
         ),
       ),
       actions: [
+        // Cancel button (shown when uploading or processing)
+        if (_isUploading || _isProcessing)
+          TextButton.icon(
+            onPressed: _cancelProcessing,
+            icon: const Icon(Icons.cancel_outlined),
+            label: const Text('Cancel'),
+            style: TextButton.styleFrom(
+              foregroundColor: Colors.red,
+            ),
+          ),
+        
+        // Close button (disabled when processing)
         TextButton(
           onPressed: _isUploading || _isProcessing ? null : () => Navigator.pop(context),
           child: const Text('Close'),
         ),
-        if (_selectedFile != null && _processResult == null)
+        
+        // Process button
+        if (_selectedFile != null && _processResult == null && !_isUploading && !_isProcessing)
           FilledButton.icon(
-            onPressed: _isUploading || _isProcessing ? null : _uploadAndProcess,
+            onPressed: _uploadAndProcess,
             icon: const Icon(LucideIcons.play),
             label: const Text('Process Video'),
+            style: FilledButton.styleFrom(
+              backgroundColor: Colors.purple,
+            ),
           ),
       ],
     );

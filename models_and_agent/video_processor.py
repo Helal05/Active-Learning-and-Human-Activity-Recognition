@@ -4,10 +4,22 @@ import glob
 import cv2
 import numpy as np
 
-from config import FRAMES_DIR
+from config import FRAMES_DIR, ENABLE_VLM_VERIFICATION
 from pose_detector import UnifiedDetector
 from rules import evaluate_violations
 from logger import setup_logger
+
+# VLM verification imports (optional, only used if ENABLE_VLM_VERIFICATION=True)
+if ENABLE_VLM_VERIFICATION:
+    from vlm_ppe_classifier import (
+        verify_gloves_vlm, 
+        verify_boots_vlm, 
+        verify_goggles_vlm,
+        verify_mask_vlm,
+        verify_ear_protection_vlm,
+        verify_face_shield_vlm
+    )
+    from keypoint_utils import get_hands_regions, get_feet_regions, get_head_region
 
 logger = setup_logger("VideoProcessor")
 
@@ -88,6 +100,110 @@ def draw_overlays(
     return img
 
 
+def verify_violations_with_vlm(
+    frame: np.ndarray,
+    violations: List[Dict],
+    keypoints: Optional[np.ndarray] = None,
+    frame_shape: Optional[Tuple[int, int]] = None,
+) -> List[Dict]:
+    """
+    Verify violations flagged with 'needs_vlm_check' using VLM.
+    Only processes violations if ENABLE_VLM_VERIFICATION is True.
+    
+    Returns:
+        Updated violations list with VLM verification results
+    """
+    if not ENABLE_VLM_VERIFICATION:
+        return violations
+    
+    if keypoints is None or frame_shape is None:
+        logger.warning("VLM verification requires keypoints and frame_shape")
+        return violations
+    
+    verified_violations = []
+    
+    for v in violations:
+        # Only verify if flagged
+        if not v.get("needs_vlm_check", False):
+            verified_violations.append(v)
+            continue
+        
+        v_type = v.get("type", "")
+        extra = v.get("extra", {})
+        
+        # VLM verification based on violation type
+        try:
+            if v_type == "NO_GLOVES" and "hands_regions" in extra:
+                # Check each hand region
+                has_gloves = False
+                for hand_region in extra["hands_regions"]:
+                    if verify_gloves_vlm(frame, hand_region):
+                        has_gloves = True
+                        break
+                
+                if has_gloves:
+                    logger.debug(f"VLM verified gloves present - removing violation")
+                    continue  # Skip this violation
+                else:
+                    v["vlm_verified"] = True
+                    v["severity"] = "HIGH"  # Upgrade severity after VLM confirmation
+            
+            elif v_type == "NO_SAFETY_BOOTS" and "feet_regions" in extra:
+                # Check each foot region
+                has_boots = False
+                for foot_region in extra["feet_regions"]:
+                    if verify_boots_vlm(frame, foot_region):
+                        has_boots = True
+                        break
+                
+                if has_boots:
+                    logger.debug(f"VLM verified safety boots present - removing violation")
+                    continue
+                else:
+                    v["vlm_verified"] = True
+                    v["severity"] = "HIGH"
+            
+            elif v_type == "NO_GOGGLES" and "region_hint" in extra:
+                # Get head/face region for verification
+                person_idx = 0  # Would need proper person matching in production
+                if person_idx < len(keypoints):
+                    head_region = get_head_region(keypoints[person_idx], frame_shape)
+                    if head_region and verify_goggles_vlm(frame, head_region):
+                        logger.debug(f"VLM verified goggles present - removing violation")
+                        continue
+                    else:
+                        v["vlm_verified"] = True
+            
+            elif v_type == "NO_MASK" and "region_hint" in extra:
+                person_idx = 0
+                if person_idx < len(keypoints):
+                    head_region = get_head_region(keypoints[person_idx], frame_shape)
+                    if head_region and verify_mask_vlm(frame, head_region):
+                        logger.debug(f"VLM verified mask present - removing violation")
+                        continue
+                    else:
+                        v["vlm_verified"] = True
+            
+            elif v_type == "NO_EAR_PROTECTION" and "region_hint" in extra:
+                person_idx = 0
+                if person_idx < len(keypoints):
+                    head_region = get_head_region(keypoints[person_idx], frame_shape)
+                    if head_region and verify_ear_protection_vlm(frame, head_region):
+                        logger.debug(f"VLM verified ear protection present - removing violation")
+                        continue
+                    else:
+                        v["vlm_verified"] = True
+        
+        except Exception as e:
+            logger.error(f"VLM verification error for {v_type}: {e}")
+            # Keep violation if VLM fails
+        
+        verified_violations.append(v)
+    
+    logger.info(f"VLM verification: {len(violations)} → {len(verified_violations)} violations")
+    return verified_violations
+
+
 def frames_dir_to_video(
     frames_dir: str = FRAMES_DIR,
     output_video_path: str = "output_violations.avi",
@@ -144,6 +260,12 @@ def frames_dir_to_video(
             keypoints=keypoints,
             frame_shape=frame.shape[:2],
         )
+        
+        # ✅ Optional VLM verification (if enabled in config)
+        if ENABLE_VLM_VERIFICATION:
+            violations = verify_violations_with_vlm(
+                frame, violations, keypoints, frame.shape[:2]
+            )
 
         all_violations.extend(violations)
 

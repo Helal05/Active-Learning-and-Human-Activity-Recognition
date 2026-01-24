@@ -3,6 +3,7 @@ import '../../../shared/widgets/app_sidebar.dart';
 import '../../../shared/widgets/app_header.dart';
 import 'overview_screen.dart';
 import 'monitoring_screen.dart';
+import 'violation_details_screen.dart';
 import 'reports_screen.dart';
 import '../../active_learning/screens/active_learning_screen.dart';
 import '../../history/screens/history_screen.dart';
@@ -22,6 +23,7 @@ class _DashboardLayoutState extends State<DashboardLayout> {
   final List<Widget> _screens = [
     const OverviewScreen(),
     const MonitoringScreen(),
+    const ViolationDetailsScreen(),
     const ReportsScreen(),
     const ActiveLearningScreen(),
     const HistoryScreen(),
